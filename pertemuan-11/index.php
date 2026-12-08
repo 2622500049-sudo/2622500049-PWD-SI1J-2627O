@@ -140,7 +140,7 @@ $jumlahKontak = count($dataKontak);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Profil Mahasiswa - Ryan Eggi Sanjaya</title>
+    <title>Profil Mahasiswa - Muhammad Ramadhani</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -298,7 +298,7 @@ $jumlahKontak = count($dataKontak);
 
             <img
                 src="img/foto-profil.jpg"
-                alt="Foto Profil Ryan Eggi Sanjaya">
+                alt="Foto Profil Ryan Eggi sanjaya">
 
         </section>
 
@@ -423,7 +423,7 @@ $jumlahKontak = count($dataKontak);
                 <a
                     target="_blank"
                     rel="noopener noreferrer"
-                    href="https://github.com/2622500049-sudo/2622500049-PWD-SI1J-2627O.git<?= bersihkan(PROFIL_GITHUB); ?>">
+                    href="https://github.com/2622500049-sudo<?= bersihkan(PROFIL_GITHUB); ?>">
                     Profil GitHub Saya
                 </a>.
             </p>
